@@ -1,4 +1,5 @@
-* !menu
-* * Admin
-* * Ranking
-* * 
+Commands  
+***
+Configs  
+***
+Menu  
