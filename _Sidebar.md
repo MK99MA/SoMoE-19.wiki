@@ -1,5 +1,0 @@
-Commands  
-***
-Configs  
-***
-Menu  
